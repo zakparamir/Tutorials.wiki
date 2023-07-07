@@ -1,4 +1,4 @@
-dir='rtl'
+<p dir='rtl' align='right'>
 * با خرید یا دریافت تستی اکانت فیلترشکن ربات برای شما لینک اشتراک ارسال خواهد کرد، با یک ضربه کپی خواهد شد
 ![Screenshot_20230708_000852_Telegram](https://github.com/zakparamir/Tutorials/assets/125697369/43e9fa87-7b74-41bf-bdf6-c8c1d76ca190)
 
@@ -17,3 +17,4 @@ dir='rtl'
 * برای اتصال به فیلترشکن دکمه Connect را در پایین بزنید تا ارتباط برقرار شود.
 ![image](https://github.com/zakparamir/Tutorials/assets/125697369/f2deaf31-625f-44ef-bbdd-b71e61049ddb)
 div dir='rtl'
+</p>
