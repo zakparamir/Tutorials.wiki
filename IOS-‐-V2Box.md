@@ -27,4 +27,10 @@
 
 ***
 
+<p dir='rtl' align='right'>• آپدیت اشتراک در صورت تغییرات زیرساختی سرور:
+
+![239949132-1db528f9-606f-469d-9ff6-1b4299f057b2](https://github.com/zakparamir/Tutorials/assets/125697369/de3df182-0b87-4045-abe1-c0aadbb88575) </p>
+
+***
+
 Credit: Hiddify
