@@ -1,3 +1,6 @@
+**[!لینک دانلود برنامه برای اندروید ⬇️](https://github.com/2dust/v2rayNG/releases/latest)**
+
+***
 <p dir='rtl' align='right'>• با خرید اکانت اختصاصی یا دریافت اکانت تستی ربات برای شما لینک اشتراک ارسال خواهد کرد که با یک ضربه قابل کپی خواهد بود، کپی کنید.
 
 ![Screenshot_20230708_000852_Telegram](https://github.com/zakparamir/Tutorials/assets/125697369/f44d4a8c-b957-4407-a1ee-4fec0e748f76) </p>
