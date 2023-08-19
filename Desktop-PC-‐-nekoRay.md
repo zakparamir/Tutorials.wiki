@@ -1,3 +1,7 @@
+**[!لینک دانلود برنامه برای کامپیوتر ⬇️](https://github.com/MatsuriDayo/nekoray/releases/latest)**
+
+***
+
 <p dir='rtl' align='right'>• با خرید اکانت اختصاصی یا دریافت اکانت تستی ربات برای شما لینک اشتراک ارسال خواهد کرد که با یک ضربه قابل کپی خواهد بود، کپی کنید.
 
 ![Screenshot_20230708_000852_Telegram](https://github.com/zakparamir/Tutorials/assets/125697369/6b1635e6-3b98-4145-a917-71b9605a0b79) </p>
