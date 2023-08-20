@@ -1,4 +1,4 @@
-**[!لینک دانلود برنامه برای کامپیوتر ⬇️](https://github.com/MatsuriDayo/nekoray/releases/latest)**
+**[لینک دانلود برنامه برای کامپیوتر](https://github.com/MatsuriDayo/nekoray/releases/latest)**
 
 ***
 
