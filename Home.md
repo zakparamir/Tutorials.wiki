@@ -4,10 +4,10 @@
 
 ***
 
-<p dir='rtl' align='right'>🔈 کانال ما 👈 @VoliaVPN</p>
+🔈 کانال ما 👈 [@VoliaVPN](https://t.me/VoliaVPN)
 
-<p dir='rtl' align='right'>👤‌ ادمین و پشتیبانی 👈 @HeHS18</p>
+👤‌ ادمین و پشتیبانی 👈 [@HeHS18](https://t.me/HeHS18)
 
-<p dir='rtl' align='right'>🤖 ربات خرید اتوماتیک 👈 @VoliaVpnBot</p>
+🤖 ربات خرید اتوماتیک 👈 [@VoliaVpnBot](https://t.me/VoliaVpnBot)
 
-<p dir='rtl' align='right'>✅️ گزارشات خرید (اعتماد مشتری) 👈 @VoliaVPNre</p>
+✅️ گزارشات خرید (اعتماد مشتری) 👈 [@VoliaVPNre](https://t.me/VoliaVPNre)
